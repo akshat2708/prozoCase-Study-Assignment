@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+html {
+  scroll-behavior: smooth;
+}
+html,
+body,
+#root {
+  font-family: 'Montserrat', sans-serif;
+}
