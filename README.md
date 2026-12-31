@@ -1,0 +1,2 @@
+# prozoCase-Study-Assignment
+Parcel Label OCR is a React web application that extracts shipment details from parcel labels and sorter (dimensioner) images. It reads the AWB number, length, width, height and weight, which reduces manual data entry in logistics and warehouse work.  Users can upload one image or many, drag and drop files, or capture a photo with the device camera
