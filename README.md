@@ -10,3 +10,16 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+A React web app that reads the AWB number, length, width, height and weight from parcel labels and sorter (dimensioner) images.
+
+Requirements
+Node.js 20.19+ or 22.12+
+npm (installed with Node.js)
+A modern browser
+Internet connection (Tesseract.js downloads its OCR engine and language data by default)
+
+npm install
+npm install react react-dom
+npm install tesseract.js
+
+npm run dev
