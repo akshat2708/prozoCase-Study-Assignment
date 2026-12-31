@@ -1,16 +1,12 @@
-# prozoCase-Study-Assignment
-Parcel Label OCR is a React web application that extracts shipment details from parcel labels and sorter (dimensioner) images. It reads the AWB number, length, width, height and weight, which reduces manual data entry in logistics and warehouse work.  Users can upload one image or many, drag and drop files, or capture a photo with the device camera
+# React + Vite
 
-A React web app that reads the AWB number, length, width, height and weight from parcel labels and sorter (dimensioner) images.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Requirements
-Node.js 20.19+ or 22.12+
-npm (installed with Node.js)
-A modern browser
-Internet connection (Tesseract.js downloads its OCR engine and language data by default)
+Currently, two official plugins are available:
 
-npm install
-npm install react react-dom
-npm install tesseract.js
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-npm run dev
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
